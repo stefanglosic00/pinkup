@@ -114,7 +114,7 @@ export default function PinkUpHome() {
 
              {/* Image 1: Before (Top Left) */}
              <div className="absolute top-10 left-0 w-64 shadow-xl bg-white p-2 z-30">
-               <div className="relative h-40 w-full overflow-hidden grayscale hover:grayscale-0 transition duration-500">
+               <div className="relative h-40 w-full overflow-hidden">
                  <Image src="/images/image1.jpg" alt="Inainte" fill className="object-cover" />
                </div>
                <div className="flex justify-between items-center mt-2 px-1">
