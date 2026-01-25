@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  /* --- COLORS --- */
+  /* Pink Ink (Dusty Rose) */
+  --color-pinkup-ink: #C08497;
+  /* Darker Accent */
+  --color-pinkup-inkDark: #A0687A;
+  /* Light Sand / Bone Background */
+  --color-pinkup-base: #F9F5F2;
+  /* Warm Gray Surface */
+  --color-pinkup-surface: #EFEBE7;
+  /* Sharp Text */
+  --color-pinkup-charcoal: #2D2D2D;
+  /* Faint Technical Lines */
+  --color-pinkup-line: rgba(45, 45, 45, 0.1);
+
+  /* --- FONTS --- */
+  /* Maps utility 'font-heading' to the Outfit font variable */
+  --font-heading: var(--font-outfit);
+  /* Maps utility 'font-body' to the Inter font variable */
+  --font-body: var(--font-inter);
+  /* Maps utility 'font-accent' to the Caveat font variable */
+  --font-accent: var(--font-caveat);
+
+  /* --- PATTERNS --- */
+  --background-image-grid-pattern: linear-gradient(to right, #2d2d2d0a 1px, transparent 1px), linear-gradient(to bottom, #2d2d2d0a 1px, transparent 1px);
+}
+
+/* Custom Utilities (Optional) */
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar {
+      display: none;
+  }
+  .scrollbar-hide {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+  }
+}
+
+:root {
+  /* Fallback for safety */
+  --foreground-rgb: 45, 45, 45;
+  --background-start-rgb: 249, 245, 242;
+  --background-end-rgb: 249, 245, 242;
+}
+
+body {
+  color: var(--color-pinkup-charcoal);
+  background: var(--color-pinkup-base);
+}
